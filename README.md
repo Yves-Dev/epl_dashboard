@@ -82,7 +82,7 @@ Suivez ces instructions pour déployer l'application localement.
 
 1. **Cloner le projet** (ou extraire l'archive) :
    ```bash
-   git clone <votre-repo-url>
+   git clone https://github.com/Yves-Dev/epl_dashboard
    cd epl_dashboard
    ```
 
