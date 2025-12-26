@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#0B5FFF"            # bleu EPL
+backgroundColor = "#F6F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F1724"
+font = "sans serif"
