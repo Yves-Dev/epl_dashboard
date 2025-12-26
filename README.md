@@ -88,11 +88,11 @@ Suivez ces instructions pour déployer l'application localement.
 
 2. **Créer un environnement virtuel** (recommandé) :
    ```bash
-   python -m venv venv
+   python -m venv .env
    # Windows
-   venv\Scripts\activate
+   .env\Scripts\activate
    # Mac/Linux
-   source venv/bin/activate
+   source .env/bin/activate
    ```
 
 3. **Installer les dépendances** :
